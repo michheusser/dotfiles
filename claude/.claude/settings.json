@@ -1,4 +1,5 @@
 {
+  "cleanupPeriodDays": 36500,
   "permissions": {
     "allow": [
       "Read",
@@ -21,6 +22,7 @@
     ],
     "defaultMode": "auto"
   },
+  "model": "claude-fable-5-2[1m]",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -61,7 +63,11 @@
     ]
   },
   "outputStyle": "Precise",
-  "model": "opus[1m]",
-  "theme": "dark",
-  "tui": "fullscreen"
+  "modelSettings": {
+    "claude-fable-5-2": {
+      "effortLevel": "medium"
+    }
+  },
+  "tui": "fullscreen",
+  "theme": "dark"
 }

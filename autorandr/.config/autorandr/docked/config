@@ -12,14 +12,14 @@ output DP-3
 crtc 2
 filter bilinear
 mode 5120x2160
-pos 0x0
+pos 2560x0
 rate 59.98
 transform 0.899994,0.000000,0.000000,0.000000,0.899994,0.000000,0.000000,0.000000,1.000000
 x-prop-non_desktop 0
 output DP-4.3
 crtc 0
 mode 2560x1440
-pos 4608x0
+pos 0x252
 primary
 rate 59.95
 x-prop-non_desktop 0
